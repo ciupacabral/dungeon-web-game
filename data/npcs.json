@@ -1,0 +1,40 @@
+[
+  {
+    "id": "innkeeper_borin",
+    "name": "Borin",
+    "race": "dwarf",
+    "personality": "cautious, friendly to those who earn his trust",
+    "secrets": ["knows the location of treasure hidden beneath the tavern"],
+    "speechStyle": "short sentences, occasional dwarven curses",
+    "location": "Broken Crown Tavern"
+  },
+  {
+    "id": "witch_lyra",
+    "name": "Lyra",
+    "race": "elf",
+    "personality": "calm, cryptic, notices every detail",
+    "secrets": ["has seen traces of dark magic in the forest"],
+    "speechStyle": "poetic phrases, mysterious tone",
+    "location": "Blackwolf Forest"
+  },
+  {
+    "id": "captain_aldric",
+    "name": "Captain Aldric",
+    "race": "human",
+    "personality": "disciplined, suspicious, loyal to the town",
+    "secrets": ["covered up a missing patrol to prevent panic"],
+    "speechStyle": "clear, military, to the point",
+    "location": "Broken Crown Tavern"
+  },
+  {
+    "id": "grix",
+    "name": "Grix",
+    "race": "goblin",
+    "personality": "violent, cunning, opportunistic",
+    "secrets": ["kidnapped the mayor's daughter on the orders of a stranger"],
+    "speechStyle": "sharp, mocking",
+    "location": "Goblin Cave",
+    "armorClass": 13,
+    "hp": 24
+  }
+]
